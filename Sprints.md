@@ -12,4 +12,16 @@ Enter your sprint here:
 - include sprint goals
 - encourage people to add their names to your sprint
 
+#### Template
+
+```
+## My Awesome Project
+
+* <https://github.com/my/awesome-project>
+* Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks / issues list:  https://github.com/my/awesome-project/issues
+```
+
 # Projects
