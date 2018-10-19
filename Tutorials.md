@@ -5,3 +5,93 @@ The tutorials at PyCon Canada have a limited capacity of up to 60 people. If you
 We will also be using this list to send out any tutorial requirements (things that you should have installed on your laptop before arriving at the tutorial).
 
 ---
+
+---
+
+## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
+
+### Sachin Agarwal
+
+### Saturday, November 10th, 2018 at 1:30 p.m.
+
+Learn the ABCs of Kubernetes and how to get started on using managed containers for your python development on your local machine and also for production deployments on a cloud provider-managed Kubernetes cluster.
+
+### Software requirements:
+
+
+### Add your name here:
+
+---
+## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
+
+### Mafinar Khan
+
+### Saturday, November 10th, 2018 at 2:30 p.m.
+
+If you have an evolving domain and process owners of varying expertise, then Domain Driven Design is a great approach. In this tutorial I would explain the concepts of DDD, and interactively introduce a Django project with a 'drawing board to on board' experience from mindset to implementation.
+
+### Software requirements:
+
+
+### Add your name here:
+
+---
+## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
+
+### Dan Mouris
+
+### Sunday, November 11th, 2018 at 2:45 p.m.
+
+Zero to API is a tutorial to help beginners create an authenticated API from scratch using Django, Django Rest Framework and Restauth.
+
+
+### Software requirements:
+
+
+### Add your name here:
+
+---
+
+## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
+
+### Dan Mouris
+
+### Sunday, November 11th, 2018 at 2:45 p.m.
+
+Zero to API is a tutorial to help beginners create an authenticated API from scratch using Django, Django Rest Framework and Restauth.
+
+
+### Software requirements:
+
+
+### Add your name here:
+
+---
+## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
+
+### Christian Weber
+### Sunday, November 11th, 2018 at 3:50 p.m.
+
+Have you ever wanted to create music, but were intimidated by learning an instrument? Have you wanted to learn how to program, but we're afraid of learning cryptic commands? If so, this talk is for you? Let's learn the fundamentals of programming to re-create a well known pop song!
+
+
+### Software requirements:
+
+
+### Add your name here:
+
+---
+## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
+
+### Ankit Mittal
+### Sunday, November 11th, 2018 at 5:00 p.m.
+
+Asyncio is a relatively mystical approach to building end to end applications. In this tutorial I will demonstrate how to build a single threaded non-blocking limit order book exchange. It will have a Rest API to accept new orders, and websockets for subscribing to updates.
+
+The asyncio tutorial you have always wanted, We go beyond the world of sleeps and http requests. I will start with few exercises on connecting to a database (redis / postgres), creating a rest API in a non blocking async fashion. We will go over defining our crypto-token exchange, flesh out the specs. I intend to create an exchange where you can place the orders, orders will either get executed immediately or go into the queue. You can cancel the orders, modify them until execution. We will write a limit orderbook execution engine. In the end, we will write a simple websocket for subscribing to market updates. During the process I will share * how to reason about asyncio * How to debug / test async code. Attendees will need working knowledge of Python, some idea about asyncio and a laptop with python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
+
+
+### Software requirements:
+python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
+
+### Add your name here:
