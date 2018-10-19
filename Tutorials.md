@@ -62,6 +62,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 
 
 ### Add your name here:
+Jia Cheng Hu
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
@@ -78,3 +79,4 @@ The asyncio tutorial you have always wanted, We go beyond the world of sleeps an
 python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
 
 ### Add your name here:
+Jia Cheng Hu
