@@ -49,23 +49,6 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 
 
 ### Add your name here:
-
----
-
-## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
-
-### Dan Mouris
-
-### Sunday, November 11th, 2018 at 2:45 p.m.
-
-Zero to API is a tutorial to help beginners create an authenticated API from scratch using Django, Django Rest Framework and Restauth.
-
-
-### Software requirements:
-
-
-### Add your name here:
-
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
