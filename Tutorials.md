@@ -20,6 +20,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 
 
 ### Add your name here:
+1. François Robichaud
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -34,6 +35,7 @@ If you have an evolving domain and process owners of varying expertise, then Dom
 
 
 ### Add your name here:
+1. François Robichaud
 
 ---
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -62,7 +64,8 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 
 
 ### Add your name here:
-Jia Cheng Hu
+1. Jia Cheng Hu
+2. François Robichaud
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
