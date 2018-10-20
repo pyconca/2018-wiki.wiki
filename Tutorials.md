@@ -21,7 +21,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 
 ### Add your name here:
 1. François Robichaud
-
+2. Ugochi Nwabueze
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -36,7 +36,7 @@ If you have an evolving domain and process owners of varying expertise, then Dom
 
 ### Add your name here:
 1. François Robichaud
-
+2. Ugochi Nwabueze
 ---
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
 
@@ -51,6 +51,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 
 
 ### Add your name here:
+1. Ugochi Nwabueze
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
