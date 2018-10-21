@@ -29,11 +29,13 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 
 ### Saturday, November 10th, 2018 at 2:30 p.m.
 
-If you have an evolving domain and process owners of varying expertise, then Domain Driven Design is a great approach. In this tutorial I would explain the concepts of DDD, and interactively introduce a Django project with a 'drawing board to on board' experience from mindset to implementation. [Details](https://2018.pycon.ca/talks/talk-PC-54119/)
+If you have an evolving domain and process owners of varying expertise, then Domain Driven Design is a great approach. In this tutorial I would explain the concepts of DDD, and interactively introduce a Django project with a 'drawing board to on board' experience from mindset to implementation. 
+
+[Details of the Session](https://2018.pycon.ca/talks/talk-PC-54119/)
 
 ### Prerequisited 
 
-While the to get started with Domain Driven Design does not demand much prerequisite but a conceptual understanding of structuring, organizing, and communicating between code models. This tutorial being based off of Django, a web-framework and focusing on a combination of live-coding and code walkthroughs, working experience with Django would yield best result. Brief explanations will be given when encountering advanced or new or advanced features (i.e. Dataclasses, Window functions, transactions), and all design patterns implemented will be thoroughly explained. Interest in design patterns (As seen in [EAA](https://martinfowler.com/eaaCatalog/) and [EAADev](https://martinfowler.com/eaaDev/)) is really good-to-have.
+This tutorial will be focusing on pattern establishment, walkthrough and some live coding of a Django project; working experience with Python, Django, and database(s) would help you get most out of this tutorial. Interest in design patterns (As seen in [EAA](https://martinfowler.com/eaaCatalog/) and [EAADev](https://martinfowler.com/eaaDev/)) is good-to-have.
 
 ### Software Requirements:
 
