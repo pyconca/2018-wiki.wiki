@@ -26,9 +26,6 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
 ### Mafinar Khan
-
-[Twitter](https://twitter.com/mafinar) | [LinkedIn](https://www.linkedin.com/in/mafinar-khan/) | [Github](https://github.com/code-shoily)
-
 ### Saturday, November 10th, 2018 at 2:30 p.m.
 
 If you have an evolving domain and process owners of varying expertise, then Domain Driven Design is a great approach. In this tutorial I would explain the concepts of DDD, and interactively introduce a Django project with a 'drawing board to on board' experience from mindset to implementation. 
@@ -44,6 +41,10 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 - Python 3.6+ (3.7 preferred)
 - Django 2.1
 - Any Django compatible DBMS
+
+### Links
+
+[Twitter](https://twitter.com/mafinar) | [LinkedIn](https://www.linkedin.com/in/mafinar-khan/) | [Github](https://github.com/code-shoily)
 
 ### Add your name here:
 1. François Robichaud
