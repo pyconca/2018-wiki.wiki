@@ -79,6 +79,8 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 ### Add your name here:
 1. Jia Cheng Hu
 2. François Robichaud
+3. Dema Abu Adas
+4. Maham Hasan
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
