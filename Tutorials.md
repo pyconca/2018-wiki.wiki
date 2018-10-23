@@ -85,6 +85,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 3. Dema Abu Adas
 4. Maham Hasan
 5. Aditya kandel
+6. Harsh Raizada
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
