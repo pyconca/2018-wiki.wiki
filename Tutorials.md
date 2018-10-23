@@ -24,6 +24,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 2. Ugochi Nwabueze
 3. Aditya kandel
 4. Katherine Bancroft
+5. Pippin Lee
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
