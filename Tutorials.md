@@ -35,7 +35,7 @@ If you have an evolving domain and process owners of varying expertise, then Dom
 
 [Details of the Session](https://2018.pycon.ca/talks/talk-PC-54119/)
 
-### Prerequisited 
+### Prerequisites 
 
 This tutorial will be focusing on pattern establishment, walkthrough and some live coding of a Django project; working experience with Python, Django, and database(s) would help you get most out of this tutorial. Interest in design patterns (As seen in [EAA](https://martinfowler.com/eaaCatalog/) and [EAADev](https://martinfowler.com/eaaDev/)) is good-to-have.
 
