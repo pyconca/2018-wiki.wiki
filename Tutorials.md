@@ -22,6 +22,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 ### Add your name here:
 1. François Robichaud
 2. Ugochi Nwabueze
+3. Aditya kandel
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -49,6 +50,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 ### Add your name here:
 1. François Robichaud
 2. Ugochi Nwabueze
+3. Aditya kandel
 ---
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
 
@@ -64,6 +66,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 
 ### Add your name here:
 1. Ugochi Nwabueze
+2. Aditya kandel
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
@@ -81,6 +84,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 2. François Robichaud
 3. Dema Abu Adas
 4. Maham Hasan
+5. Aditya kandel
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
@@ -97,3 +101,4 @@ The asyncio tutorial you have always wanted, We go beyond the world of sleeps an
 python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
 
 ### Add your name here:
+1. Aditya kandel
