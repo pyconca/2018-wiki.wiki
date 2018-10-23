@@ -4,6 +4,8 @@ PyCon Canada Development Sprints is a day of intensive learning and development 
 
 PyCon Canada provides the space and infrastructure (network, power, tables & chairs); you bring your skills, humanity, and brainpower (oh! and don't forget your computer).
 
+This event will take place at [The Design Exchange](http://dx.org) located at [234 Bay Street](https://www.openstreetmap.org/?mlat=43.64771&mlon=-79.38013#map=19/43.64771/-79.38013) in Toronto.
+
 Enter your sprint here:
 
 - include links to your project
