@@ -8,13 +8,15 @@ We will also be using this list to send out any tutorial requirements (things th
 
 ---
 
-## [A Basic Introduction to PySpark Dataframes by exploring ASF Gender Diversity Data](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
+## [A Basic Introduction to PySpark Dataframes by exploring ASF Gender Diversity Data](https://2018.pycon.ca/talks/talk-A-9004/)
 
 ### Caelyn McAulay and Holden Karau
 
 ### Saturday, November 10th, 2018 at 10:30 a.m.
 
 Apache Spark is a fast and general engine for big data processing. Using PySpark, you can work with Spark DataFrames in Python. The target audience is familiar with Python and looking to get their feet wet with data science and/or the Spark framework. This tutorial will cover reading in data from files and basic DataFrame operations. While this session cannot provide enough background to support professional work with Spark, we aim to provide some interesting initial tools and pointers on how to go deeper for those interested.
+
+Please note that this tutorial is 2 hours long.
 
 ### Software requirements:
 
