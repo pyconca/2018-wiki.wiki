@@ -124,3 +124,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 ### Add your name here:
 1. Aditya kandel
 2. Katherine Bancroft
+3. Jairo Jair
