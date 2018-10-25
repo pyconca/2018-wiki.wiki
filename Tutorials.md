@@ -24,6 +24,7 @@ Please note that this tutorial is 2 hours long.
 ### Add your name here:
 1. Prashant Chopra
 2. Santosh Kumar Singh
+3. Ahmad Haroon Syed
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -45,6 +46,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 5. Pippin Lee
 6. Prashant Chopra
 7. Santosh Kumar Singh
+8. Ahmad Haroon Syed
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -111,6 +113,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 4. Maham Hasan
 5. Aditya kandel
 6. Harsh Raizada
+7. Ahmad Haroon Syed
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
