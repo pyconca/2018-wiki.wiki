@@ -23,7 +23,7 @@ Please note that this tutorial is 2 hours long.
 
 ### Add your name here:
 1. Prashant Chopra
-2. Santosh Singh
+2. Santosh Kumar Singh
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -44,7 +44,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 4. Katherine Bancroft
 5. Pippin Lee
 6. Prashant Chopra
-7. Santosh Singh
+7. Santosh Kumar Singh
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -91,7 +91,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 1. Ugochi Nwabueze
 2. Aditya kandel
 3. Prashant Chopra
-4. Santosh Singh
+4. Santosh Kumar Singh
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
