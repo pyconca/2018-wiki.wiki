@@ -49,6 +49,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 8. Ahmad Haroon Syed
 9. Nicole Carlson
 10. Mike Kelly
+11. Ignacio Ruiz
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -118,6 +119,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 6. Harsh Raizada
 7. Ahmad Haroon Syed
 8. Jude H. Kurniawan
+9. Ignacio Ruiz
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
@@ -137,3 +139,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 1. Aditya kandel
 2. Katherine Bancroft
 3. Jairo Jair
+4. Ignacio Ruiz
