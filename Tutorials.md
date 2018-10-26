@@ -117,6 +117,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 5. Aditya kandel
 6. Harsh Raizada
 7. Ahmad Haroon Syed
+8. Jude H. Kurniawan
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
