@@ -25,6 +25,7 @@ Please note that this tutorial is 2 hours long.
 1. Prashant Chopra
 2. Santosh Kumar Singh
 3. Ahmad Haroon Syed
+4. Stephen Childs
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -50,6 +51,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 9. Nicole Carlson
 10. Mike Kelly
 11. Ignacio Ruiz
+12. Stephen Childs
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
