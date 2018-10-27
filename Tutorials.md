@@ -52,6 +52,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 10. Mike Kelly
 11. Ignacio Ruiz
 12. Stephen Childs
+13. Aly Sivji
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -82,6 +83,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 2. Ugochi Nwabueze
 3. Aditya kandel
 4. Marius Butuc
+
 ---
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
 
@@ -143,3 +145,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 2. Katherine Bancroft
 3. Jairo Jair
 4. Ignacio Ruiz
+5. Aly Sivji
