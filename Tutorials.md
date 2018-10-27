@@ -100,6 +100,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 2. Aditya kandel
 3. Prashant Chopra
 4. Santosh Kumar Singh
+5. Natasha Scott
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
