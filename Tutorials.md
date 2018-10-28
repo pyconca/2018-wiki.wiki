@@ -103,6 +103,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 3. Prashant Chopra
 4. Santosh Kumar Singh
 5. Natasha Scott
+6. Adam Lu
 ---
 ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
@@ -125,6 +126,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 7. Ahmad Haroon Syed
 8. Jude H. Kurniawan
 9. Ignacio Ruiz
+10. Adam Lu
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
