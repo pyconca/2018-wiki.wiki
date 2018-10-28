@@ -26,6 +26,7 @@ Please note that this tutorial is 2 hours long.
 2. Santosh Kumar Singh
 3. Ahmad Haroon Syed
 4. Stephen Childs
+5. Tony Feng
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
