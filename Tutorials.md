@@ -84,8 +84,24 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 2. Ugochi Nwabueze
 3. Aditya kandel
 4. Marius Butuc
+---
+
+## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
+
+### Alex Galea
+
+### Saturday, November 10th, 2018 at 3:45pm.
+
+Search engine optimization (SEO) requires a variety of technical considerations, such as page titles, redirects and structured data. With Python we can build a scalable pipeline to extract and audit this data from web pages. We’ll show how this (and more) can be done using a Jupyter Notebook!
+
+
+### Software requirements:
+
+
+### Add your name here:
 
 ---
+
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
 
 ### Dan Mouris
@@ -107,6 +123,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 6. Adam Lu
 7. Tony Feng
 ---
+
 ##Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
 
 ~~## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)~~
