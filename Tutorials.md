@@ -107,7 +107,9 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 6. Adam Lu
 7. Tony Feng
 ---
-## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
+##Oct. 31 update: Christian is unable to make PyCon Canada this year and this session has been cancelled.
+
+~~## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)
 
 ### Christian Weber
 ### Sunday, November 11th, 2018 at 3:50 p.m.
@@ -129,7 +131,7 @@ Have you ever wanted to create music, but were intimidated by learning an instru
 8. Jude H. Kurniawan
 9. Ignacio Ruiz
 10. Adam Lu
-11. Tony Feng
+11. Tony Feng~~
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
