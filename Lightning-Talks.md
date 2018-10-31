@@ -2,6 +2,7 @@ Lightning talks are taking place on Sunday November 11th starting at 9am. Anyone
 
 * Myles Braithwaite, **An Untitled Lightning Talk**
 * Stephen Childs, **Never Pay Library Late Fees Again**
+* Howard Schneider, **Classless but Ebbinghaus-polite Python Coding**
 
 ## Template
 
