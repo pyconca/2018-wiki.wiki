@@ -111,6 +111,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 1. Gary Tam
 2. Prashant Chopra
 3. Johnny Cochrane
+4. Jon Li
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
