@@ -29,6 +29,7 @@ Please note that this tutorial is 2 hours long.
 5. Tony Feng
 6. Obiamaka Agbaneje
 7. Paul Gamble
+8. Tim von Hahn
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
