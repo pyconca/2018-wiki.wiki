@@ -168,9 +168,9 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 13. Paul Gamble
 ---
 
-##Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
+## Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
 
-~~## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)~~
+~~ ## [Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)~~
 
 ---
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
