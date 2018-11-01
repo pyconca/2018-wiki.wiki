@@ -114,6 +114,22 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 4. Jon Li
 ---
 
+## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
+
+### Heather Spetalnick
+
+### Sunday, November 11th, 2018 at 11:00am.
+
+Have you ever seen a dog and wanted to know what breed it was? In this tutorial, you will learn how to train an image classification model using transfer learning.
+
+The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit PyTorch training jobs for both single-node and distributed runs on Azure compute. The model is trained to classify dog breeds first using a pretrained ResNet model that has been trained on the [Stanford Dog dataset](http://vision.stanford.edu/aditya86/ImageNetDogs/).
+
+### Software requirements:
+
+
+### Add your name here:
+---
+
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
 
 ### Dan Mouris
