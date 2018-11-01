@@ -68,6 +68,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 21. Paul Gamble
 22. Tim von Hahn
 23. Ryan Ahn
+24. Oleksii Troian
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
