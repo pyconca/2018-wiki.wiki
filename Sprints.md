@@ -28,4 +28,4 @@ Enter your sprint here:
 
 # Projects
 
-* Interested in sprinting on a Project? Add your name: [Paul Gamble](https://github.com/paulywill)
+* Interested in sprinting on a Project: [Paul Gamble](https://github.com/paulywill)
