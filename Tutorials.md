@@ -12,7 +12,7 @@ We will also be using this list to send out any tutorial requirements (things th
 
 ### Caelyn McAulay and Holden Karau
 
-### Saturday, November 10th, 2018 at 10:30 a.m.
+### Saturday, November 10th, 2018 at 10:30 a.m - 12:30pm.
 
 Apache Spark is a fast and general engine for big data processing. Using PySpark, you can work with Spark DataFrames in Python. The target audience is familiar with Python and looking to get their feet wet with data science and/or the Spark framework. This tutorial will cover reading in data from files and basic DataFrame operations. While this session cannot provide enough background to support professional work with Spark, we aim to provide some interesting initial tools and pointers on how to go deeper for those interested.
 
@@ -33,7 +33,7 @@ Please note that this tutorial is 2 hours long.
 
 ### Sachin Agarwal
 
-### Saturday, November 10th, 2018 at 1:30 p.m.
+### Saturday, November 10th, 2018 at 1:30 p.m - 2:30pm.
 
 Learn the ABCs of Kubernetes and how to get started on using managed containers for your python development on your local machine and also for production deployments on a cloud provider-managed Kubernetes cluster.
 
@@ -64,7 +64,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
 ### Mafinar Khan
-### Saturday, November 10th, 2018 at 2:30 p.m.
+### Saturday, November 10th, 2018 at 2:30 p.m - 3:30pm.
 
 If you have an evolving domain and process owners of varying expertise, then Domain Driven Design is a great approach. In this tutorial I would explain the concepts of DDD, and interactively introduce a Django project with a 'drawing board to on board' experience from mindset to implementation. 
 
@@ -99,7 +99,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 
 ### Alex Galea
 
-### Saturday, November 10th, 2018 at 3:45pm.
+### Saturday, November 10th, 2018 at 3:45pm - 4:45pm.
 
 Search engine optimization (SEO) requires a variety of technical considerations, such as page titles, redirects and structured data. With Python we can build a scalable pipeline to extract and audit this data from web pages. We’ll show how this (and more) can be done using a Jupyter Notebook!
 
@@ -118,7 +118,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 
 ### Heather Spetalnick
 
-### Sunday, November 11th, 2018 at 11:00am.
+### Sunday, November 11th, 2018 at 11:00am - 12:30pm.
 
 Have you ever seen a dog and wanted to know what breed it was? In this tutorial, you will learn how to train an image classification model using transfer learning.
 
@@ -134,7 +134,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 
 ### Dan Mouris
 
-### Sunday, November 11th, 2018 at 2:45 p.m.
+### Sunday, November 11th, 2018 at 2:45 p.m - 3:45pm.
 
 Zero to API is a tutorial to help beginners create an authenticated API from scratch using Django, Django Rest Framework and Restauth.
 
@@ -164,7 +164,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
 
 ### Ankit Mittal
-### Sunday, November 11th, 2018 at 5:00 p.m.
+### Sunday, November 11th, 2018 at 5:00 p.m - 6:00pm.
 
 Asyncio is a relatively mystical approach to building end to end applications. In this tutorial I will demonstrate how to build a single threaded non-blocking limit order book exchange. It will have a Rest API to accept new orders, and websockets for subscribing to updates.
 
