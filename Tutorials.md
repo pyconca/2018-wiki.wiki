@@ -60,6 +60,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 17. Orlando Ramirez
 18. Dean Wang
 19. Johnny Cochrane
+20. Obiamaka Agbaneje
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -129,6 +130,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 
 ### Add your name here:
 1. Prashant Chopra
+2. Obiamaka Agbaneje
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -155,6 +157,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 9. Franndy Abreu
 10. Gangrae Jo
 11. Jon Li
+12. Obiamaka Agbaneje
 ---
 
 ##Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
