@@ -57,6 +57,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 14. Kym Watts
 15. Gary Tam
 16. Dean Holbrough
+17. Orlando Ramirez
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -86,6 +87,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 2. Ugochi Nwabueze
 3. Aditya kandel
 4. Marius Butuc
+5. Orlando Ramirez
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
