@@ -122,6 +122,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 3. Johnny Cochrane
 4. Jon Li
 5. Obiamaka Agbaneje
+6. Andrew Tan
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -204,3 +205,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 8. Shagun Sodhani
 9. Paul Gamble
 10. Ryan Ahn
+11. Andrew Tan
