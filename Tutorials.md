@@ -28,6 +28,7 @@ Please note that this tutorial is 2 hours long.
 4. Stephen Childs
 5. Tony Feng
 6. Obiamaka Agbaneje
+7. Paul Gamble
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -62,6 +63,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 18. Dean Wang
 19. Johnny Cochrane
 20. Obiamaka Agbaneje
+21. Paul Gamble
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -95,6 +97,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 6. Johnny Cochrane
 7. Franndy Abreu
 8. Gangrae Jo
+9. Paul Gamble
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -133,6 +136,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 ### Add your name here:
 1. Prashant Chopra
 2. Obiamaka Agbaneje
+3. Paul Gamble
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -160,6 +164,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 10. Gangrae Jo
 11. Jon Li
 12. Obiamaka Agbaneje
+13. Paul Gamble
 ---
 
 ##Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -189,3 +194,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 6. Johnny Cochrane
 7. Jon Li
 8. Shagun Sodhani
+9. Paul Gamble
