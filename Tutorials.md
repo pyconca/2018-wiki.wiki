@@ -90,6 +90,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 3. Aditya kandel
 4. Marius Butuc
 5. Orlando Ramirez
+6. Johnny Cochrane
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
