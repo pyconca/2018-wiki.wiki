@@ -58,6 +58,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 15. Gary Tam
 16. Dean Holbrough
 17. Orlando Ramirez
+18. Dean Wang
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
