@@ -27,6 +27,7 @@ Please note that this tutorial is 2 hours long.
 3. Ahmad Haroon Syed
 4. Stephen Childs
 5. Tony Feng
+6. Obiamaka Agbaneje
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -113,6 +114,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 2. Prashant Chopra
 3. Johnny Cochrane
 4. Jon Li
+5. Obiamaka Agbaneje
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
