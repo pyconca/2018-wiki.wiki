@@ -36,6 +36,7 @@ Please note that this tutorial is 2 hours long.
 12. Michael Zhai 
 13. Raul Samayoa
 14. Roozbeh Dolatshahi
+15. Bin Wu 
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -84,6 +85,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 32. Victoria Mothersill
 33. Matthew Culver
 34. Katie Kleemola
+35. Bin Wu 
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -179,6 +181,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 13. Victoria Mothersill
 14. Matthew Culver
 15. Shimiao Dong
+16. Bin Wu 
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -215,6 +218,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 19. Raul Samayoa
 20. Devin Mens
 21. Roozbeh Dolatshahi
+22. Bin Wu
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
