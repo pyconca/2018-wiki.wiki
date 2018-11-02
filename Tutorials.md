@@ -116,7 +116,6 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 9. Paul Gamble
 10. Elisabeth Lam
 11. Devin Mens
-12. Nicolas Leblanc
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
