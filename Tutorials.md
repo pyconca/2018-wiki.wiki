@@ -32,6 +32,7 @@ Please note that this tutorial is 2 hours long.
 8. Tim von Hahn
 9. Mikael Peterson
 10. Iruoma Nwabuzor
+11. Joel Babcock
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -152,6 +153,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 6. Amy Gordon
 7. Stephen Childs
 8. Iruoma Nwabuzor
+9. Joel Babcock
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
