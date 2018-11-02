@@ -33,6 +33,7 @@ Please note that this tutorial is 2 hours long.
 9. Mikael Peterson
 10. Iruoma Nwabuzor
 11. Joel Babcock
+12. Michael Zhai 
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -128,7 +129,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 6. Andrew Tan
 7. Stephen Childs
 8. Iruoma Nwabuzor
-
+9. Michael Zhai 
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -154,6 +155,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 7. Stephen Childs
 8. Iruoma Nwabuzor
 9. Joel Babcock
+10. Michael Zhai 
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -185,10 +187,11 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 14. Tim von Hahn
 15. Ryan Ahn
 16. Iruoma Nwabuzor
+17. Michael Zhai 
 ---
 
-## Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
-
+### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
+3
 ## ~~[Engineering Pop Songs with Python](https://2018.pycon.ca/talks/talk-PC-53380/)~~
 
 ---
