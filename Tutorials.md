@@ -73,6 +73,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 23. Ryan Ahn
 24. Oleksii Troian
 25. Ali Jina 
+26. Elisabeth Lam
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -107,6 +108,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 7. Franndy Abreu
 8. Gangrae Jo
 9. Paul Gamble
+10. Elisabeth Lam
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -131,6 +133,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 7. Stephen Childs
 8. Iruoma Nwabuzor
 9. Michael Zhai 
+10. Elisabeth Lam
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -157,6 +160,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 8. Iruoma Nwabuzor
 9. Joel Babcock
 10. Michael Zhai 
+11. Elisabeth Lam
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -189,6 +193,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 15. Ryan Ahn
 16. Iruoma Nwabuzor
 17. Michael Zhai 
+18. Elisabeth Lam
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -221,3 +226,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 10. Ryan Ahn
 11. Andrew Tan
 12. Alex Coates
+13. Elisabeth Lam
