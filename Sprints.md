@@ -28,4 +28,23 @@ Enter your sprint here:
 
 # Projects
 
+## Flask & Werkzeug
+
+* Flask: <https://github.com/pallets/flask>
+* Werkzeug: <https://github.com/pallets/werkzeug>
+* Main Contact: [David Lord](https://github.com/davidism)
+* Interested in sprinting on This Project? Add your name:
+**
+* Sprint tasks / issues list:  
+** https://github.com/pallets/flask/issues
+** https://github.com/pallets/werkzeug/issues
+
+## Write the Docs
+
+* <https://github.com/writethedocs>
+* Main Contact: [David Lord](https://github.com/davidism)
+* Interested in sprinting on This Project? Add your name:
+** 
+* Sprint tasks / issues list: https://github.com/writethedocs/www/issues
+
 * Interested in sprinting on a Project: [Paul Gamble](https://github.com/paulywill)
