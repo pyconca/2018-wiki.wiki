@@ -34,18 +34,11 @@ Enter your sprint here:
 * Werkzeug: <https://github.com/pallets/werkzeug>
 * Main Contact: [David Lord](https://github.com/davidism)
 * Interested in sprinting on This Project? Add your name:
-**
+    * Your name here
 * Sprint tasks / issues list:  
-** https://github.com/pallets/flask/issues
-** https://github.com/pallets/werkzeug/issues
-
-## Write the Docs
-
-* <https://github.com/writethedocs>
-* Main Contact: [David Lord](https://github.com/davidism)
-* Interested in sprinting on This Project? Add your name:
-** 
-* Sprint tasks / issues list: https://github.com/writethedocs/www/issues
+    * https://github.com/pallets/flask/issues
+    * https://github.com/pallets/werkzeug/issues
+    * A focus on writing and updating documentation, but we're willing to mentor for any task you find interesting.
 
 ## Pandas Documentation Sprint
 
