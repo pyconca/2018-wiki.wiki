@@ -151,6 +151,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 11. Raul Samayoa
 12. Roozbeh Dolatshahi
 13. Bin Wu
+14. Tony Feng
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -183,6 +184,8 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 14. Matthew Culver
 15. Shimiao Dong
 16. Bin Wu 
+17. Adam Lu
+18. Tony Feng
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
