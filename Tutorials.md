@@ -34,6 +34,7 @@ Please note that this tutorial is 2 hours long.
 10. Iruoma Nwabuzor
 11. Joel Babcock
 12. Michael Zhai 
+13. Raul Samayoa
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -74,6 +75,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 24. Oleksii Troian
 25. Ali Jina 
 26. Elisabeth Lam
+27. Raul Samayoa
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -161,6 +163,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 9. Joel Babcock
 10. Michael Zhai 
 11. Elisabeth Lam
+12. Raul Samayoa
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -227,3 +230,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 11. Andrew Tan
 12. Alex Coates
 13. Elisabeth Lam
+14. Raul Samayoa
