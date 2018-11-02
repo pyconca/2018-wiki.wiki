@@ -220,3 +220,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 9. Paul Gamble
 10. Ryan Ahn
 11. Andrew Tan
+12. Alex Coates
