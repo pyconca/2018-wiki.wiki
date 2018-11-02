@@ -31,6 +31,7 @@ Please note that this tutorial is 2 hours long.
 7. Paul Gamble
 8. Tim von Hahn
 9. Mikael Peterson
+10. Iruoma Nwabuzor
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -149,6 +150,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 5. Ryan Ahn
 6. Amy Gordon
 7. Stephen Childs
+8. Iruoma Nwabuzor
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -179,6 +181,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 13. Paul Gamble
 14. Tim von Hahn
 15. Ryan Ahn
+16. Iruoma Nwabuzor
 ---
 
 ## Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
