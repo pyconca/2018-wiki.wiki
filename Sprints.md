@@ -47,5 +47,15 @@ Enter your sprint here:
 ** 
 * Sprint tasks / issues list: https://github.com/writethedocs/www/issues
 
+## Pandas Documentation Sprint
+
+*   <https://github.com/pandas-dev/pandas>
+*   Main Contact: [Myles Braithwaite](mailto:myles@pycon.ca)
+*   Contribution Guidelines: <http://pandas-docs.github.io/pandas-docs-travis/contributing.html#contributing-to-the-documentation>
+*   Interested in sprinting on This Project? Add your name:
+    *   _Your Name_
+*   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
+
 ### Interested in sprinting on a Project
+
 * [Paul Gamble](https://github.com/paulywill)
