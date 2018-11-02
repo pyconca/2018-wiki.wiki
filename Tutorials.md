@@ -126,6 +126,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 5. Obiamaka Agbaneje
 6. Andrew Tan
 7. Stephen Childs
+8. Iruoma Nwabuzor
 
 ---
 
