@@ -83,6 +83,8 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 31. Diego Figueroa
 32. Victoria Mothersill
 33. Matthew Culver
+34. Katie Kleemola
+
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -249,3 +251,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 14. Raul Samayoa
 15. Victoria Mothersill
 16. Matthew Culver
+17. Katie Kleemola
