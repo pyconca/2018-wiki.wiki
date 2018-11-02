@@ -77,6 +77,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 26. Elisabeth Lam
 27. Raul Samayoa
 28. Leslie Finlay
+29. Devin Mens
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -112,6 +113,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 8. Gangrae Jo
 9. Paul Gamble
 10. Elisabeth Lam
+11. Devin Mens
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -200,6 +202,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 17. Michael Zhai 
 18. Elisabeth Lam
 19. Raul Samayoa
+20. Devin Mens
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
