@@ -36,7 +36,8 @@ Please note that this tutorial is 2 hours long.
 12. Michael Zhai 
 13. Raul Samayoa
 14. Roozbeh Dolatshahi
-15. Bin Wu 
+15. Bin Wu
+16. Vladimir Yasenovskiy 
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -152,6 +153,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 12. Roozbeh Dolatshahi
 13. Bin Wu
 14. Tony Feng
+15. Vladimir Yasenovskiy
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -223,6 +225,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 20. Devin Mens
 21. Roozbeh Dolatshahi
 22. Bin Wu
+23. Vladimir Yasenovskiy
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
