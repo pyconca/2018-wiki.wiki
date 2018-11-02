@@ -47,4 +47,5 @@ Enter your sprint here:
 ** 
 * Sprint tasks / issues list: https://github.com/writethedocs/www/issues
 
-* Interested in sprinting on a Project: [Paul Gamble](https://github.com/paulywill)
+### Interested in sprinting on a Project
+* [Paul Gamble](https://github.com/paulywill)
