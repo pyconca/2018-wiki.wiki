@@ -35,6 +35,7 @@ Please note that this tutorial is 2 hours long.
 11. Joel Babcock
 12. Michael Zhai 
 13. Raul Samayoa
+14. Roozbeh Dolatshahi
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -78,6 +79,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 27. Raul Samayoa
 28. Leslie Finlay
 29. Devin Mens
+30. Roozbeh Dolatshahi
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -140,6 +142,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 9. Michael Zhai 
 10. Elisabeth Lam
 11. Raul Samayoa
+12. Roozbeh Dolatshahi
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -203,6 +206,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 18. Elisabeth Lam
 19. Raul Samayoa
 20. Devin Mens
+21. Roozbeh Dolatshahi
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
