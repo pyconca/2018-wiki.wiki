@@ -136,6 +136,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 8. Iruoma Nwabuzor
 9. Michael Zhai 
 10. Elisabeth Lam
+11. Raul Samayoa
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -197,6 +198,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 16. Iruoma Nwabuzor
 17. Michael Zhai 
 18. Elisabeth Lam
+19. Raul Samayoa
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
