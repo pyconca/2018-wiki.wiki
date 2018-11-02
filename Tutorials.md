@@ -81,6 +81,8 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 29. Devin Mens
 30. Roozbeh Dolatshahi
 31. Diego Figueroa
+32. Victoria Mothersill
+33. Matthew Culver
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -172,6 +174,8 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 10. Michael Zhai 
 11. Elisabeth Lam
 12. Raul Samayoa
+13. Victoria Mothersill
+14. Matthew Culver
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -242,3 +246,5 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 12. Alex Coates
 13. Elisabeth Lam
 14. Raul Samayoa
+15. Victoria Mothersill
+16. Matthew Culver
