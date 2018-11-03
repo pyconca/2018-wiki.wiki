@@ -87,7 +87,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 33. Matthew Culver
 34. Katie Kleemola
 35. Bin Wu 
-
+36. Marcel J Thony
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -154,6 +154,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 13. Bin Wu
 14. Tony Feng
 15. Vladimir Yasenovskiy
+16. Marcel J Thony
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -226,6 +227,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 21. Roozbeh Dolatshahi
 22. Bin Wu
 23. Vladimir Yasenovskiy
+24. Marcel J Thony
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
