@@ -228,6 +228,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 22. Bin Wu
 23. Vladimir Yasenovskiy
 24. Marcel J Thony
+25. Brad Dillon
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
