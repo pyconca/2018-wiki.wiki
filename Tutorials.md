@@ -127,6 +127,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 10. Elisabeth Lam
 11. Devin Mens
 12. Ming Ming Tan
+13. Timothy Art
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -159,6 +160,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 15. Vladimir Yasenovskiy
 16. Marcel J Thony
 17. Ming Ming Tan
+18. Timothy Art
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -235,6 +237,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 24. Marcel J Thony
 25. Brad Dillon
 26. Ming Ming Tan
+27. Timothy Art
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
