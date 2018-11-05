@@ -38,6 +38,7 @@ Please note that this tutorial is 2 hours long.
 14. Roozbeh Dolatshahi
 15. Bin Wu
 16. Vladimir Yasenovskiy 
+17. Ming Ming Tan
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -88,6 +89,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 34. Katie Kleemola
 35. Bin Wu 
 36. Marcel J Thony
+37. Ming Ming Tan
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -124,6 +126,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 9. Paul Gamble
 10. Elisabeth Lam
 11. Devin Mens
+12. Ming Ming Tan
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -155,6 +158,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 14. Tony Feng
 15. Vladimir Yasenovskiy
 16. Marcel J Thony
+17. Ming Ming Tan
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -189,6 +193,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 16. Bin Wu 
 17. Adam Lu
 18. Tony Feng
+19. Ming Ming Tan
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -229,6 +234,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 23. Vladimir Yasenovskiy
 24. Marcel J Thony
 25. Brad Dillon
+26. Ming Ming Tan
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -266,3 +272,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 15. Victoria Mothersill
 16. Matthew Culver
 17. Katie Kleemola
+18. Ming Ming Tan
