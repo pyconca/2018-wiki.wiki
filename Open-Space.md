@@ -2,7 +2,7 @@
 
 The *St. George Room* on 3rd floor is open for all to have an open space. If you want to plan a meeting in this room. Please sign up below:
 --- 
-##Saturday November 10
+## Saturday November 10
 
 ### 10:30 - 11:00
 _title of space_
@@ -28,7 +28,7 @@ _title of space_
 _title of space_
 
 ---
-##Sunday November 10
+## Sunday November 10
 
 ### 11:00 - 11:30
 _title of space_
