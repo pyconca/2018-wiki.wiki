@@ -90,6 +90,8 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 35. Bin Wu 
 36. Marcel J Thony
 37. Ming Ming Tan
+38. Charles Desbiens
+39. David Sekieta
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
