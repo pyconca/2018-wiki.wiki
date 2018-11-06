@@ -163,6 +163,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 16. Marcel J Thony
 17. Ming Ming Tan
 18. Timothy Art
+19. Francois Robichaud
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -240,6 +241,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 25. Brad Dillon
 26. Ming Ming Tan
 27. Timothy Art
+28. Francois Robichaud
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -278,3 +280,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 16. Matthew Culver
 17. Katie Kleemola
 18. Ming Ming Tan
+19. Francois Robichaud
