@@ -40,6 +40,7 @@ Please note that this tutorial is 2 hours long.
 16. Vladimir Yasenovskiy 
 17. Ming Ming Tan
 18. Steven Hope
+19. Nuo Chen
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
