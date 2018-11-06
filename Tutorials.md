@@ -39,6 +39,7 @@ Please note that this tutorial is 2 hours long.
 15. Bin Wu
 16. Vladimir Yasenovskiy 
 17. Ming Ming Tan
+18. Steven Hope
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -166,6 +167,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 17. Ming Ming Tan
 18. Timothy Art
 19. Francois Robichaud
+20. Steven Hope
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
