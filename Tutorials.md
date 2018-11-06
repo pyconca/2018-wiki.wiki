@@ -96,6 +96,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 39. David Sekieta
 40. Michael Soulier
 41. Steven Hope
+42. Nuo Chen
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -169,6 +170,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 18. Timothy Art
 19. Francois Robichaud
 20. Steven Hope
+21. Nuo Chen
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
