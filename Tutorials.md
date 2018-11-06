@@ -97,6 +97,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 40. Michael Soulier
 41. Steven Hope
 42. Nuo Chen
+43. Shimiao Dong
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
