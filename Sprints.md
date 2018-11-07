@@ -49,6 +49,7 @@ Enter your sprint here:
 *   Contribution Guidelines: <http://pandas-docs.github.io/pandas-docs-travis/contributing.html#contributing-to-the-documentation>
 *   Interested in sprinting on This Project? Add your name:
     *   [Obiamaka Agbaneje](https://github.com/oagbaneje)
+    *   [Ian Santillan](https://github.com/siopow)
     *   _Your Name_
 *   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
 
