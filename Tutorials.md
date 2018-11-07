@@ -42,6 +42,7 @@ Please note that this tutorial is 2 hours long.
 18. Steven Hope
 19. Nuo Chen
 20. Jude Kurniawan
+21. Bella Ainani
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -99,6 +100,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 41. Steven Hope
 42. Nuo Chen
 43. Shimiao Dong
+44. Bella Ainani
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -137,6 +139,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 11. Devin Mens
 12. Ming Ming Tan
 13. Timothy Art
+14. Bella Ainani
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -212,6 +215,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 20. Nuo Chen
 21. Aingharan Uthayakumar
 22. Jude Kurniawan
+23. Bella Ainani
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -258,6 +262,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 29. Steven Hope
 30. Nuo Chen
 31. Aingharan Uthayakumar
+32. Bella Ainani
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -267,7 +272,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 ## [Building your own crypto exchange in async python](https://2018.pycon.ca/talks/talk-A-9015/)
 
 ### Ankit Mittal
-### Sunday, November 11th, 2018 at 5:00 p.m - 6:00pm.
+### Sunday, November 11th, 2018 at 4:55 p.m - 5:55pm.
 
 Asyncio is a relatively mystical approach to building end to end applications. In this tutorial I will demonstrate how to build a single threaded non-blocking limit order book exchange. It will have a Rest API to accept new orders, and websockets for subscribing to updates.
 
