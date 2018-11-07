@@ -35,6 +35,7 @@ Enter your sprint here:
 * Main Contact: [David Lord](https://github.com/davidism)
 * Interested in sprinting on This Project? Add your name:
     * [Abhishek Gupta](https://github.com/atg-abhishek)
+    * [Chris Saunders](https://github.com/canadianchris)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
