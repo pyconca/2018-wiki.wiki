@@ -43,6 +43,7 @@ Please note that this tutorial is 2 hours long.
 19. Nuo Chen
 20. Jude Kurniawan
 21. Bella Ainani
+22. Jia Cheng Hu
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -101,6 +102,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 42. Nuo Chen
 43. Shimiao Dong
 44. Bella Ainani
+45. Jia Cheng Hu
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -216,6 +218,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 21. Aingharan Uthayakumar
 22. Jude Kurniawan
 23. Bella Ainani
+24. Jia Cheng Hu
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
