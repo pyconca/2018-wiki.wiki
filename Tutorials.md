@@ -103,6 +103,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 43. Shimiao Dong
 44. Bella Ainani
 45. Jia Cheng Hu
+46. Nick Tkachov
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -142,6 +143,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 12. Ming Ming Tan
 13. Timothy Art
 14. Bella Ainani
+15. Nick Tkachov
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -180,6 +182,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 21. Nuo Chen
 22. Aingharan Uthayakumar
 23. Cesar Osorio
+24. Nick Tkachov
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -220,6 +223,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 22. Jude Kurniawan
 23. Bella Ainani
 24. Jia Cheng Hu
+25. Nick Tkachov
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -268,6 +272,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 31. Aingharan Uthayakumar
 32. Bella Ainani
 33. Eleanor Stribling
+34. Nick Tkachov
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
