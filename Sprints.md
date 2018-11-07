@@ -36,6 +36,7 @@ Enter your sprint here:
 * Interested in sprinting on This Project? Add your name:
     * [Abhishek Gupta](https://github.com/atg-abhishek)
     * [Chris Saunders](https://github.com/canadianchris)
+    * [Johnny Cochrane](https://github.com/oikake)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
