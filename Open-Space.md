@@ -13,7 +13,7 @@ _title of space_
 ### 12 - 12:30
 _title of space_
 ### 13:30 - 14:00
-_title of space_
+How to make a stand-alone application on Windows using PyInstaller
 ### 14 - 14:30
 _title of space_
 ### 14:30 - 15:00
