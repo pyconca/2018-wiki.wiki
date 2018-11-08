@@ -4,6 +4,7 @@ Lightning talks are taking place on Sunday November 11th starting at 9am. Anyone
 * Stephen Childs, **Never Pay Library Late Fees Again**
 * Howard Schneider, **Classless but Ebbinghaus-polite Python Coding**
 * Aly Sivji, **Interactive Introspection with `ls`**
+* Juti Noppornpitak, **Systematic Problem Solving Process**
 
 ## Template
 
