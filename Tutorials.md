@@ -144,6 +144,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 13. Timothy Art
 14. Bella Ainani
 15. Nick Tkachov
+16. Yawar Amin @yawaramin
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
