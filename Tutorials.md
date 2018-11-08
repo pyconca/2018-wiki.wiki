@@ -116,6 +116,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 52. Jason McNeil
 53. Saravana Nukala
 54. Scott Wise
+55. Bill Maca
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
