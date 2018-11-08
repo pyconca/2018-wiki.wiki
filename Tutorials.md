@@ -46,6 +46,7 @@ Please note that this tutorial is 2 hours long.
 22. Jia Cheng Hu
 23. Jonathan Erez
 24. Michael DeSantis
+25. Jason McNeil
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -111,6 +112,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 49. Michael DeSantis
 50. Sarah Morrison
 51. Martial Pageau
+52. Jason McNeil
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
