@@ -162,7 +162,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 
 Search engine optimization (SEO) requires a variety of technical considerations, such as page titles, redirects and structured data. With Python we can build a scalable pipeline to extract and audit this data from web pages. We’ll show how this (and more) can be done using a Jupyter Notebook!
 
-**November 8 update: Due to illness, Alex is unable to attend PyCon Canada. He has graciously gave his notes so others can run this tutorial. Many thanks to Myles Braithwaite and Abraham Varricatt for taking the lead.**
+**November 8 update:** Due to illness, Alex is unable to attend PyCon Canada. He has graciously gave his notes so others can run this tutorial. Many thanks to Myles Braithwaite and Abraham Varricatt for taking the lead.
 
 
 ### Software requirements:
