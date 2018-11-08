@@ -44,6 +44,7 @@ Please note that this tutorial is 2 hours long.
 20. Jude Kurniawan
 21. Bella Ainani
 22. Jia Cheng Hu
+23. Jonathan Erez
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
