@@ -113,6 +113,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 50. Sarah Morrison
 51. Martial Pageau
 52. Jason McNeil
+53. Saravana Nukala
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
@@ -239,6 +240,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 25. Nick Tkachov
 26. Alberto Mangones
 27. Sarah Morrison
+28. Saravana Nukala
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
