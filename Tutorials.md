@@ -45,6 +45,7 @@ Please note that this tutorial is 2 hours long.
 21. Bella Ainani
 22. Jia Cheng Hu
 23. Jonathan Erez
+24. Michael DeSantis
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
@@ -107,6 +108,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 46. Nick Tkachov
 47. Catherine Sawatzky
 48. Vincent Poirier
+49. Michael DeSantis
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
