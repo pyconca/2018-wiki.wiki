@@ -292,6 +292,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 32. Bella Ainani
 33. Eleanor Stribling
 34. Nick Tkachov
+35. Scott Wise
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
