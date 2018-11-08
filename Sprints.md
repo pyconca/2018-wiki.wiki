@@ -55,6 +55,13 @@ Enter your sprint here:
     *   _Your Name_
 *   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
 
+## Imagination Brainstorming/Development Sprint
+
+* <https://github.com/shiroyuki/Imagination>
+* Main Contact: [Juti Noppornpitak](https://github.com/shiroyuki)
+* Interested in sprinting on This Project? Add your name:
+* Sprint tasks / issues list:  https://github.com/shiroyuki/Imagination/issues
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
