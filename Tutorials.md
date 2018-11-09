@@ -59,6 +59,9 @@ Please note that this tutorial is 2 hours long.
 Learn the ABCs of Kubernetes and how to get started on using managed containers for your python development on your local machine and also for production deployments on a cloud provider-managed Kubernetes cluster.
 
 ### Software requirements:
+A laptop with a web-browser is optional but will be useful to follow the tutorial.
+
+[Tutorial material](https://github.com/bigbitbus/k8s-tutorial-python) is available.
 
 
 ### Add your name here:
