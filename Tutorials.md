@@ -306,6 +306,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 34. Nick Tkachov
 35. Scott Wise
 36. Shaofang Xu
+37. Radu Nicolae
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -350,3 +351,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 22. Thomas Rogers
 23. Colin Rolfe
 24. Seak Pek Chhan
+25. Radu Nicolae
