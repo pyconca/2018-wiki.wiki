@@ -48,6 +48,7 @@ Please note that this tutorial is 2 hours long.
 24. Michael DeSantis
 25. Jason McNeil
 26. Scott Wise
+27. Sergei Ryshkevich
 ---
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
