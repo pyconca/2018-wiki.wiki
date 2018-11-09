@@ -253,6 +253,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 27. Sarah Morrison
 28. Saravana Nukala
 29. Geoffrey Roig 
+30. Shaofang Xu
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -303,6 +304,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 33. Eleanor Stribling
 34. Nick Tkachov
 35. Scott Wise
+36. Shaofang Xu
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
