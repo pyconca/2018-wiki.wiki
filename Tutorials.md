@@ -119,6 +119,7 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 55. Bill Maca
 56. Kaven Thériault
 57. Nikhil Kardale
+58. Jennifer Refat
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
