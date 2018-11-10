@@ -25,7 +25,6 @@ Please note that this tutorial is 2 hours long.
 1. Prashant Chopra
 2. Santosh Kumar Singh
 3. Ahmad Haroon Syed
-4. Stephen Childs
 5. Tony Feng
 6. Obiamaka Agbaneje
 7. Paul Gamble
