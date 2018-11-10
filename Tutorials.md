@@ -152,6 +152,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 72. Steven diao
 73. Peter Ling
 74. Sowmya Tatavarty
+75. Alex Kogan
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
