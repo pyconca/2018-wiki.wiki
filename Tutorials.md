@@ -127,6 +127,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 59. Radu Nicolae
 60. Chris Dryden
 61. Daniel ZivKovic
+62. Alex Snurnikov
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
