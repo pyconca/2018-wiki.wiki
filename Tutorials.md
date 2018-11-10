@@ -134,7 +134,6 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 44. Bella Ainani
 45. Jia Cheng Hu
 46. Nick Tkachov
-47. Catherine Sawatzky
 48. Vincent Poirier
 49. Michael DeSantis
 50. Sarah Morrison
