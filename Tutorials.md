@@ -51,6 +51,7 @@ Please note that this tutorial is 2 hours long.
 27. Sergei Ryshkevich
 28. Shaofang Xu
 29. Daniel ZivKovic
+30. William Nguyen
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -128,6 +129,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 60. Chris Dryden
 61. Daniel ZivKovic
 62. Alex Snurnikov
+63. William Nguyen
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -175,6 +177,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 19. Stanley Woo
 20. Daniel ZivKovic
 21. Daniel Gipps
+22. William Nguyen
 
 ---
 
