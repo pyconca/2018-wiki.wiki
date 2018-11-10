@@ -235,6 +235,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 36. John Yayros
 37. Alex Coates
 38. Laurent Domenech-Cabaud
+39. Oleksii Troian
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
