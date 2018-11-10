@@ -169,6 +169,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 78. Dean Way
 79. Anshul Sharma
 80. Alex Maistrov
+81. Roya Kachooei
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -228,8 +229,6 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 31. Sowmya Tatavarty
 32. Matthew Barnes
 33. Lynn Wang
-34. Neil Guzman
-35. Alex Maistrov
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -400,6 +399,8 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 49. Sowmya tatavarty
 50. Johnny Cochrane
 51. Lynn Wang
+52. Roya Kachooei
+53. Max 
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
