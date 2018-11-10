@@ -274,6 +274,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 31. Ian Santillan
 32. Daniel ZivKovic
 33. Jennifer Garner
+34. Justin Schonfeld
 
 ---
 
@@ -329,6 +330,8 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 37. Radu Nicolae
 38. Daniel ZivKovic
 39. Renee Chan
+40. Jennifer Garner
+41. Justin Schonfeld
 
 ---
 
