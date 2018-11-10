@@ -225,6 +225,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 30. Alexis Charest-Descomme
 31. Sowmya Tatavarty
 32. Matthew Barnes
+33. Lynn Wang
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -328,6 +329,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 39. Du Zheng
 40. Sowmya Tatavarty
 41. Jonathan Deng
+42. Lynn Wang
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -393,6 +395,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 48. Du Zheng
 49. Sowmya tatavarty
 50. Johnny Cochrane
+51. Lynn Wang
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -447,3 +450,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 32. George Wang
 33. Tahin Monzoor
 34. Sowmya Tatavarty
+35. Lynn Wang
