@@ -430,6 +430,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 55. Mandy Cheang
 56. Jennifer Refat
 57. Emmanuel Ogbizi-Ugbe
+58. Jeff McKay
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
