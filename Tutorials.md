@@ -234,6 +234,8 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 34. Neil Guzman
 35. Alex Maistrov 
 36. John Yayros
+37. Alex Coates
+38. Laurent Domenech-Cabaud
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -343,6 +345,8 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 43. Steven Diao
 44. Alex Maistrov
 45. Neil Guzman
+46. Laurent Domenech-Cabaud
+47. Alex Coates
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
