@@ -303,6 +303,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 36. George Wang
 37. William Kong
 38. Tahin Monzoor
+39. Du Zheng
 
 ---
 
