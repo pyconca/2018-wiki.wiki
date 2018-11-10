@@ -62,6 +62,7 @@ Please note that this tutorial is 2 hours long.
 39. Mishal Sayed
 40. Alexis Charest-Descomme
 41. Peter Ling
+42. Sowmya Tatavarty
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -150,7 +151,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 71. Thiago Prado
 72. Steven diao
 73. Peter Ling
-
+74. Sowmya Tatavarty
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -207,6 +208,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 28. Oleg Serov
 29. Mishal Sayed
 30. Alexis Charest-Descomme
+31. Sowmya Tatavarty
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -252,6 +254,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 26. Katherine Gao
 27. Mishal Sayed
 28. Alexis Charest-Descomme
+29. Sowmya Tatavarty
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -307,7 +310,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 37. William Kong
 38. Tahin Monzoor
 39. Du Zheng
-
+40. Sowmya Tatavarty
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -371,6 +374,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 46. Laurynas Navidauskas
 47. William Kong
 48. Du Zheng
+49. Sowmya tatavarty
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
@@ -424,3 +428,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 31. Liming Lai
 32. George Wang
 33. Tahin Monzoor
+34. Sowmya Tatavarty
