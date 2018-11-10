@@ -217,7 +217,6 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 29. Mishal Sayed
 30. Alexis Charest-Descomme
 31. Sowmya Tatavarty
-32. Matthew Barnes
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -384,6 +383,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 47. William Kong
 48. Du Zheng
 49. Sowmya tatavarty
+50. Johnny Cochrane
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
