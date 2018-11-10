@@ -358,7 +358,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 45. Katherine Gao
 46. Laurynas Navidauskas
 47. William Kong
-
+48. Du Zheng
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
