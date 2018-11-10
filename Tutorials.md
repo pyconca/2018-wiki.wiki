@@ -295,6 +295,8 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 32. Con Healy
 33. Richard Millson
 34. Charles Langlois
+35. Franndy Abreu
+36. Gangrae Jo
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
