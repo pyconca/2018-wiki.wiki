@@ -167,6 +167,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 76. Matthew Barnes
 77. Max Van Lyl
 78. Dean Way
+79. Anshul Sharma
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
