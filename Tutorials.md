@@ -195,6 +195,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 23. Du Zheng
 24. Laurynas Navidauskas
 25. Boris Lau
+26. Mike Hoyle
 
 ---
 
