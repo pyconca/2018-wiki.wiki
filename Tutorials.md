@@ -228,7 +228,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 23. Nick Tkachov
 24. Daniel ZivKovic
 25. Martin Lai
-26. Katherine Gai
+26. Katherine Gao
 
 ---
 
