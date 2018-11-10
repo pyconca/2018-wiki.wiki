@@ -70,6 +70,7 @@ Please note that this tutorial is 2 hours long.
 47. Maxime St-Pierre
 48. Larbi Gharib
 49. Nathalie Connolly 
+50. Ankit Mittal
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
