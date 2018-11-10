@@ -67,5 +67,6 @@ Enter your sprint here:
 
 * [Paul Gamble](https://github.com/paulywill)
 * [Doug Latornell](mailto:doug.latornell@43ravens.ca)
+* [Paul Ganssle](https://ganssle.io) (@pganssle)
 
 This line is a test edit.
