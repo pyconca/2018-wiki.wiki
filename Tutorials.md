@@ -71,6 +71,21 @@ Please note that this tutorial is 2 hours long.
 48. Larbi Gharib
 49. Nathalie Connolly 
 50. Ankit Mittal
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+58.
+59.
+60.
+
+#### Waitlist
+
+61.
+62. ...
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -147,32 +162,32 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 58. Jennifer Refat
 59. Radu Nicolae
 60. Chris Dryden
+
+#### Waitlist
+
 61. Dariush Azimi
-
-### Waitlist
-
-61. Daniel ZivKovic
-62. Alex Snurnikov
-63. William Nguyen
-64. Robert Valencia
-65. Liming Lai
-66. Pascal de Ladurantaye
-67. Mariam Sawires
-68. Kristen Morgan
-69. Aurora Li
-70. Laurynas Navidauskas
-71. Thiago Prado
-72. Steven diao
-73. Peter Ling
-74. Sowmya Tatavarty
-75. Alex Kogan
-76. Matthew Barnes
-77. Max Van Lyl
-78. Dean Way
-79. Anshul Sharma
-80. Alex Maistrov
-81. Roya Kachooei
-82. Ivan Moruhyi
+62. Daniel ZivKovic
+63. Alex Snurnikov
+64. William Nguyen
+65. Robert Valencia
+66. Liming Lai
+67. Pascal de Ladurantaye
+68. Mariam Sawires
+69. Kristen Morgan
+70. Aurora Li
+71. Laurynas Navidauskas
+72. Thiago Prado
+73. Steven diao
+74. Peter Ling
+75. Sowmya Tatavarty
+76. Alex Kogan
+77. Matthew Barnes
+78. Max Van Lyl
+79. Dean Way
+80. Anshul Sharma
+81. Alex Maistrov
+82. Roya Kachooei
+83. Ivan Moruhyi
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
