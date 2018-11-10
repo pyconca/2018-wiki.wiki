@@ -53,6 +53,7 @@ Please note that this tutorial is 2 hours long.
 29. Daniel ZivKovic
 30. William Nguyen
 31. Robert Valencia
+32. Adrian Diaz
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
