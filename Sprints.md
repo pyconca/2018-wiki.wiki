@@ -69,3 +69,4 @@ Enter your sprint here:
 * [Paul Gamble](https://github.com/paulywill)
 * [Doug Latornell](mailto:doug.latornell@43ravens.ca)
 * [Paul Ganssle](https://ganssle.io) (@pganssle)
+* [Benoit Paquet](https://github.com/benoxoft)
