@@ -132,6 +132,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 62. Alex Snurnikov
 63. William Nguyen
 64. Robert Valencia
+65. Martin Lai
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -222,6 +223,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 22. Cesar Osorio
 23. Nick Tkachov
 24. Daniel ZivKovic
+25. Martin Lai
 
 ---
 
@@ -385,3 +387,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 28. Daniel Gipps
 29. Robert Valencia
 30. Xiaomin Huang 
+31. Martin Lai
