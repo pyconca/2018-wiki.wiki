@@ -217,6 +217,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 29. Mishal Sayed
 30. Alexis Charest-Descomme
 31. Sowmya Tatavarty
+32. Matthew Barnes
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
