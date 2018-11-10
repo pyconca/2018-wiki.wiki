@@ -206,11 +206,10 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 17. Ming Ming Tan
 18. Timothy Art
 19. Francois Robichaud
-20. Steven Hope
-21. Nuo Chen
-22. Aingharan Uthayakumar
-23. Cesar Osorio
-24. Nick Tkachov
+20. Nuo Chen
+21. Aingharan Uthayakumar
+22. Cesar Osorio
+23. Nick Tkachov
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
