@@ -85,7 +85,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 
 [Tutorial material](https://github.com/bigbitbus/k8s-tutorial-python) is available.
 
-[Screencast of the presenter's laptop](join.me/kubernetes101)
+[Screencast of the presenter's laptop](https://join.me/kubernetes101)
 
 ### Add your name here:
 1. François Robichaud
