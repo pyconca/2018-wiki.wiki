@@ -173,6 +173,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 18. Colin Rolfe
 19. Stanley Woo
 20. Daniel ZivKovic
+21. Daniel Gipps
 
 ---
 
