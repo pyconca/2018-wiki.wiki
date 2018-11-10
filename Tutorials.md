@@ -172,6 +172,8 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 17. Vincent Poirier
 18. Colin Rolfe
 19. Stanley Woo
+20. Daniel ZivKovic
+
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
@@ -363,3 +365,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 24. Seak Pek Chhan
 25. Radu Nicolae
 26. George Usan-Podgornov
+27. Daniel ZivKovic
