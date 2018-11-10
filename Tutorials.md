@@ -335,6 +335,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 41. Justin Schonfeld
 42. Kumru Dikmenli
 43. Xiaomin Huang 
+44. Michael DeSantis
 
 ---
 
