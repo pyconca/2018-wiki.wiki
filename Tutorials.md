@@ -201,6 +201,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 24. Laurynas Navidauskas
 25. Boris Lau
 26. Mike Hoyle
+27. Tahin Monzoor
 
 ---
 
