@@ -400,7 +400,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 50. Johnny Cochrane
 51. Lynn Wang
 52. Roya Kachooei
-53. Max 
+53. Max Van Lyl
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
