@@ -145,6 +145,9 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 58. Jennifer Refat
 59. Radu Nicolae
 60. Chris Dryden
+
+### Waitlist
+
 61. Daniel ZivKovic
 62. Alex Snurnikov
 63. William Nguyen
