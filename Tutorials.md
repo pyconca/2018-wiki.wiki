@@ -61,7 +61,6 @@ Please note that this tutorial is 2 hours long.
 38. Tahin Monzoor
 39. Mishal Sayed
 40. Alexis Charest-Descomme
-41. Harsh Raizada
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -248,6 +247,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 25. Martin Lai
 26. Katherine Gao
 27. Mishal Sayed
+28. Alexis Charest-Descomme
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
