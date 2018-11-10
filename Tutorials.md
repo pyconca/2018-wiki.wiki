@@ -212,6 +212,8 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 21. Aingharan Uthayakumar
 22. Cesar Osorio
 23. Nick Tkachov
+24. Daniel ZivKovic
+
 ---
 
 ## [Dog Classification using PyTorch](https://2018.pycon.ca/talks/talk-A-9009/)
@@ -259,6 +261,8 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 29. Geoffrey Roig 
 30. Shaofang Xu
 31. Ian Santillan
+32. Daniel ZivKovic
+
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -311,6 +315,8 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 35. Scott Wise
 36. Shaofang Xu
 37. Radu Nicolae
+38. Daniel ZivKovic
+
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
