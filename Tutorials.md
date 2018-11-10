@@ -80,7 +80,7 @@ Please note that this tutorial is 2 hours long.
 57.
 58.
 59.
-60. 
+60.
 
 #### Waitlist
 
