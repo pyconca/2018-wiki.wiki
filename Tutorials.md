@@ -56,6 +56,7 @@ Please note that this tutorial is 2 hours long.
 33. Pascal de Ladurantaye
 34. Du Zheng
 35. Katherine Gao
+36. George Wang
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -283,6 +284,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 33. Jennifer Garner
 34. Justin Schonfeld
 35. Xiaomin Huang 
+36. George Wang
 
 ---
 
@@ -396,3 +398,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 29. Robert Valencia
 30. Xiaomin Huang 
 31. Martin Lai
+32. George Wang
