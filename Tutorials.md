@@ -58,6 +58,7 @@ Please note that this tutorial is 2 hours long.
 35. Katherine Gao
 36. George Wang
 
+
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
 ### Sachin Agarwal
@@ -141,6 +142,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 67. Mariam Sawires
 68. Kristen Morgan
 69. Aurora Li
+70. Laurynas Navidauskas
 
 
 ---
