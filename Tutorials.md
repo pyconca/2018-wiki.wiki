@@ -465,3 +465,5 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 33. Tahin Monzoor
 34. Sowmya Tatavarty
 35. Lynn Wang
+36. Alex Maistrov
+37. Neil Guzman
