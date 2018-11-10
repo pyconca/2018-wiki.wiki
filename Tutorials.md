@@ -354,3 +354,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 23. Colin Rolfe
 24. Seak Pek Chhan
 25. Radu Nicolae
+26. George Usan-Podgornov
