@@ -38,6 +38,7 @@ Enter your sprint here:
     * [Chris Saunders](https://github.com/canadianchris)
     * [Johnny Cochrane](https://github.com/oikake)
     * [Bruk Habtu](https://gitlab.com/brukhabtu)
+    * [JJ](https://gitlab.com/jairojair)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
