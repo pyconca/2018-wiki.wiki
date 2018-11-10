@@ -63,6 +63,7 @@ Please note that this tutorial is 2 hours long.
 40. Alexis Charest-Descomme
 41. Peter Ling
 42. Sowmya Tatavarty
+43. Harsh Raizada
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
