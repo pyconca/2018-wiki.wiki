@@ -80,7 +80,7 @@ Please note that this tutorial is 2 hours long.
 57.
 58.
 59.
-60.
+60. 
 
 #### Waitlist
 
@@ -450,6 +450,12 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 56. Jennifer Refat
 57. Emmanuel Ogbizi-Ugbe
 58. Jeff McKay
+59. 
+60. 
+
+#### Waitlist
+61. 
+62. ...
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
