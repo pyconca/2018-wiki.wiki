@@ -357,6 +357,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 46. Laurent Domenech-Cabaud
 47. Alex Coates
 48. Kevin Harris
+49. Emmanuel Ogbizi-Ugbe
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -428,6 +429,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 54. Steven Diao
 55. Mandy Cheang
 56. Jennifer Refat
+57. Emmanuel Ogbizi-Ugbe
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
