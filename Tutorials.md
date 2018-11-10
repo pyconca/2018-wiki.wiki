@@ -53,6 +53,7 @@ Please note that this tutorial is 2 hours long.
 30. William Nguyen
 31. Robert Valencia
 32. Adrian Diaz
+33. Pascal de Ladurantaye
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -133,6 +134,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 63. William Nguyen
 64. Robert Valencia
 65. Martin Lai
+66. Pascal de Ladurantaye
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
