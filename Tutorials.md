@@ -143,6 +143,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 68. Kristen Morgan
 69. Aurora Li
 70. Laurynas Navidauskas
+71. Thiago Prado
 
 
 ---
