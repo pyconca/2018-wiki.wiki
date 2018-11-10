@@ -147,6 +147,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 58. Jennifer Refat
 59. Radu Nicolae
 60. Chris Dryden
+61. Dariush Azimi
 
 ### Waitlist
 
@@ -242,6 +243,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 39. Oleksii Troian
 40. Peter Ling
 41. Emmanuel Ogbizi-Ugbe
+42. Dariush Azimi
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
