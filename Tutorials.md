@@ -50,6 +50,7 @@ Please note that this tutorial is 2 hours long.
 26. Scott Wise
 27. Sergei Ryshkevich
 28. Shaofang Xu
+29. Daniel ZivKovic
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -63,7 +64,6 @@ Learn the ABCs of Kubernetes and how to get started on using managed containers 
 A laptop with a web-browser is optional but will be useful to follow the tutorial.
 
 [Tutorial material](https://github.com/bigbitbus/k8s-tutorial-python) is available.
-
 
 ### Add your name here:
 1. François Robichaud
@@ -126,6 +126,8 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 58. Jennifer Refat
 59. Radu Nicolae
 60. Chris Dryden
+61. Daniel ZivKovic
+
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
 
