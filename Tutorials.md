@@ -197,6 +197,9 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 
 [Twitter](https://twitter.com/mafinar) | [LinkedIn](https://www.linkedin.com/in/mafinar-khan/) | [Github](https://github.com/code-shoily)
 
+### Slides
+[Default](https://slides.com/mafinarkhan/ddddd/) | [Live](https://slides.com/mafinarkhan/ddddd/live)
+
 ### Add your name here:
 1. François Robichaud
 2. Ugochi Nwabueze
