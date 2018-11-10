@@ -272,6 +272,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 30. Shaofang Xu
 31. Ian Santillan
 32. Daniel ZivKovic
+33. Jennifer Garner
 
 ---
 
