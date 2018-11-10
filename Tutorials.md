@@ -52,6 +52,7 @@ Please note that this tutorial is 2 hours long.
 28. Shaofang Xu
 29. Daniel ZivKovic
 30. William Nguyen
+31. Robert Valencia
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -130,6 +131,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 61. Daniel ZivKovic
 62. Alex Snurnikov
 63. William Nguyen
+64. Robert Valencia
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
@@ -373,3 +375,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 26. George Usan-Podgornov
 27. Daniel ZivKovic
 28. Daniel Gipps
+29. Robert Valencia
