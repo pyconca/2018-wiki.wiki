@@ -241,6 +241,7 @@ This tutorial will be focusing on pattern establishment, walkthrough and some li
 38. Laurent Domenech-Cabaud
 39. Oleksii Troian
 40. Peter Ling
+41. Emmanuel Ogbizi-Ugbe
 ---
 
 ## [Python for SEO: Web Scraping](https://2018.pycon.ca/talks/talk-PC-53321/)
