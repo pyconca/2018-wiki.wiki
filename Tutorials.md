@@ -66,7 +66,10 @@ Please note that this tutorial is 2 hours long.
 43. Harsh Raizada
 44. Sowndarya krishnamoorthy
 45. Francois Robichaud
-46. Kaveh Tehrani 
+46. Kaveh Tehrani
+47. Maxime St-Pierre
+48. Larbi Gharib
+49. Nathalie Connolly 
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
