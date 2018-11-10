@@ -55,6 +55,7 @@ Please note that this tutorial is 2 hours long.
 32. Adrian Diaz
 33. Pascal de Ladurantaye
 34. Du Zheng
+35. Katherine Gao
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -227,6 +228,7 @@ Search engine optimization (SEO) requires a variety of technical considerations,
 23. Nick Tkachov
 24. Daniel ZivKovic
 25. Martin Lai
+26. Katherine Gai
 
 ---
 
@@ -339,6 +341,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 42. Kumru Dikmenli
 43. Xiaomin Huang 
 44. Michael DeSantis
+45. Katherine Gao
 
 ---
 
