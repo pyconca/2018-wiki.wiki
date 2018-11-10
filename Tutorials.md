@@ -140,6 +140,8 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 66. Pascal de Ladurantaye
 67. Mariam Sawires
 68. Kristen Morgan
+69. Aurora Li
+
 
 ---
 ## [Doing Domain Driven Design with Django, or DDDDD](https://2018.pycon.ca/schedule-day-1/#talk-PC-54119)
