@@ -61,6 +61,7 @@ Please note that this tutorial is 2 hours long.
 38. Tahin Monzoor
 39. Mishal Sayed
 40. Alexis Charest-Descomme
+41. Peter Ling
 
 ## [Kubernetes for Python Programmers](https://2018.pycon.ca/schedule-day-1/#talk-PC-51523)
 
@@ -148,6 +149,7 @@ A laptop with a web-browser is optional but will be useful to follow the tutoria
 70. Laurynas Navidauskas
 71. Thiago Prado
 72. Steven diao
+73. Peter Ling
 
 
 ---
