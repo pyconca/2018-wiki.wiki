@@ -41,7 +41,7 @@ Enter your sprint here:
     * [JJ](https://github.com/jairojair)
     * [Chris Dryden](https://gitlab.com/chrisdryden)
     * [Jarek Piórkowski](https://piorkowski.ca/)
-    * [Daniel Mouris] (https://github.com/dgmouris
+    * [Daniel Mouris] (https://github.com/dgmouris)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
