@@ -380,6 +380,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 50. Peter Ling
 51. Nicole Parrot
 52. Wendy Wang
+53. Krish Chowdhary
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
@@ -454,7 +455,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 57. Emmanuel Ogbizi-Ugbe
 58. Jeff McKay
 59. Peter Ling
-60. 
+60. Krish Chowdhary
 
 #### Waitlist
 61. 
@@ -520,3 +521,4 @@ python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5
 39. Kaiser Dandangi
 40. Matthew Barnes
 41. Dean Way
+42. Krish Chowdhary
