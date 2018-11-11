@@ -38,7 +38,7 @@ Enter your sprint here:
     * [Chris Saunders](https://github.com/canadianchris)
     * [Johnny Cochrane](https://github.com/oikake)
     * [Bruk Habtu](https://gitlab.com/brukhabtu)
-    * [JJ](https://gitlab.com/jairojair)
+    * [JJ](https://github.com/jairojair)
     * [Chris Dryden](https://gitlab.com/chrisdryden)
     * [Jarek Piórkowski](https://piorkowski.ca/)
     * Your name here
