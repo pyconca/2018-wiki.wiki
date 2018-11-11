@@ -497,7 +497,7 @@ The asyncio tutorial you have always wanted, We go beyond the world of sleeps an
 
 Code for exchange written in asyncio: https://github.com/ankitml/pyconca-tutorial-exchange
 
-[Download slides for tutorial: ](https://github.com/ankitml/pyconca-tutorial-exchange/blob/master/pycon-tutorial.pdf)
+[Slides for tutorial: ](https://docs.google.com/presentation/d/1bJ38Fv6K2Xmgqq-7mZHcWT39wo_P0sfThGt2R-QkcHs/edit?usp=sharing)
 
 ### Software requirements:
 python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
