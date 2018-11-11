@@ -460,7 +460,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 60. Krish Chowdhary
 
 #### Waitlist
-61. 
+61. Will Barker
 62. ...
 ---
 
