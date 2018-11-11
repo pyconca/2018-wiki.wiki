@@ -394,6 +394,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 61. . Aaron Wislang
 62. . Hannele Kormano
 63. . Howard Schneider
+64. . Vijay Rajasekar
 
 
 ---
@@ -549,4 +550,3 @@ requirements.txt: [https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f7
 46. Alex Snurnikov
 48. Allison Browne
 49. Abhin Chhabra
-50. Vijay Rajasekar
