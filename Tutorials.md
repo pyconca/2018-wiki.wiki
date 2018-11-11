@@ -489,7 +489,9 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 
 Asyncio is a relatively mystical approach to building end to end applications. In this tutorial I will demonstrate how to build a single threaded non-blocking limit order book exchange. It will have a Rest API to accept new orders, and websockets for subscribing to updates.
 
-The asyncio tutorial you have always wanted, We go beyond the world of sleeps and http requests. I intend to create an exchange where you can place the orders, orders will either get executed immediately or go into the queue. You can cancel the orders, modify them until execution. We will write a limit orderbook execution engine. We will write a simple websocket for subscribing to market updates. Attendees will need working knowledge of Python, some idea about asyncio and a laptop with python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
+The asyncio tutorial you have always wanted, We go beyond the world of sleeps and http requests. I intend to create an exchange where you can place the orders, orders will either get executed immediately or go into the queue. You can cancel the orders, modify them until execution. We will write a limit orderbook execution engine. We will write a simple websocket for subscribing to market updates. Attendees will need working knowledge of Python, some idea about asyncio.
+
+Code for exchange written in asyncio: https://github.com/ankitml/pyconca-tutorial-exchange
 
 
 ### Software requirements:
