@@ -43,7 +43,7 @@ _Testing Data Pipelines_
 ### 15:30 - 16:00
 _Boardgame dev: Design and Play testing_
 ### 16 - 16:30
-_title of space_
+_Boardgame dev: Design and Play testing_
 ### 16:30 - 17:00
 _title of space_
 
