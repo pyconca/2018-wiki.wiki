@@ -35,7 +35,7 @@ _title of space_
 ### 11:30 - 12:00
 _title of space_
 ### 12 - 12:30
-_title of space_
+_Python Bloggers & Educators Hangout: On Creating Helpful Tutorials_
 ### 12:30 - 13:00
 _title of space_
 ### 15 - 15:30
