@@ -40,6 +40,7 @@ Enter your sprint here:
     * [Bruk Habtu](https://gitlab.com/brukhabtu)
     * [JJ](https://gitlab.com/jairojair)
     * [Chris Dryden](https://gitlab.com/chrisdryden)
+    * [Jarek Piórkowski](https://piorkowski.ca/)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
