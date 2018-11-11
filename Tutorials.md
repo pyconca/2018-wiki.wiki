@@ -463,6 +463,7 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 #### Waitlist
 61. Will Barker
 62. Kristen Morgan
+63. ...
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
