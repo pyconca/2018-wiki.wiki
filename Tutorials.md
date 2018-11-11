@@ -478,6 +478,8 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 62. Kristen Morgan
 63. Cesar Osorio
 64. Amaury Couveignes
+65. JM López
+66. Javier Ramírez 
 ---
 
 ### Oct. 31 update: Christian is unable to make it to PyCon Canada this year and this session has been cancelled.
