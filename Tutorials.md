@@ -475,11 +475,13 @@ Zero to API is a tutorial to help beginners create an authenticated API from scr
 
 Asyncio is a relatively mystical approach to building end to end applications. In this tutorial I will demonstrate how to build a single threaded non-blocking limit order book exchange. It will have a Rest API to accept new orders, and websockets for subscribing to updates.
 
-The asyncio tutorial you have always wanted, We go beyond the world of sleeps and http requests. I will start with few exercises on connecting to a database (redis / postgres), creating a rest API in a non blocking async fashion. We will go over defining our crypto-token exchange, flesh out the specs. I intend to create an exchange where you can place the orders, orders will either get executed immediately or go into the queue. You can cancel the orders, modify them until execution. We will write a limit orderbook execution engine. In the end, we will write a simple websocket for subscribing to market updates. During the process I will share * how to reason about asyncio * How to debug / test async code. Attendees will need working knowledge of Python, some idea about asyncio and a laptop with python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
+The asyncio tutorial you have always wanted, We go beyond the world of sleeps and http requests. I intend to create an exchange where you can place the orders, orders will either get executed immediately or go into the queue. You can cancel the orders, modify them until execution. We will write a limit orderbook execution engine. We will write a simple websocket for subscribing to market updates. Attendees will need working knowledge of Python, some idea about asyncio and a laptop with python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
 
 
 ### Software requirements:
 python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
+requirements.txt: https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f750a
+
 
 ### Add your name here:
 1. Aditya kandel
