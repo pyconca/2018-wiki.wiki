@@ -71,7 +71,7 @@ Please note that this tutorial is 2 hours long.
 48. Larbi Gharib
 49. Nathalie Connolly 
 50. Ankit Mittal
-51. 
+51. Amaury Couveignes
 52.
 53.
 54.
