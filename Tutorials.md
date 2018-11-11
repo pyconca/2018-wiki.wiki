@@ -480,7 +480,8 @@ The asyncio tutorial you have always wanted, We go beyond the world of sleeps an
 
 ### Software requirements:
 python 3.7 installed (3.5+ will work). Apart from this we will also need Redis 5.0.
-requirements.txt: https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f750a
+
+requirements.txt: [https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f750a](https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f750a)
 
 
 ### Add your name here:
