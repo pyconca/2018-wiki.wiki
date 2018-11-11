@@ -529,3 +529,4 @@ requirements.txt: [https://gist.github.com/ankitml/c84630f8f1070298a11e2db5d28f7
 42. Krish Chowdhary
 43. Slava Senchenko
 44. Cailen McQuattie
+45. Joseph Kahn
