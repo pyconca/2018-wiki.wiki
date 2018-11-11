@@ -387,6 +387,14 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 57. Ben Cuthbert
 58. Daniel Gale
 59. Martin Cayouette
+60. .
+
+#### Waitlist
+
+61. .
+62. .
+
+
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
