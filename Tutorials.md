@@ -384,6 +384,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 54. Adrian Chong
 55. Cailen McQuattie
 56. David Pothier
+57. Ben Cuthbert
 58. Daniel Gale
 ---
 
