@@ -393,6 +393,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 
 61. . Aaron Wislang
 62. . Hannele Kormano
+63. . Howard Schneider
 
 
 ---
