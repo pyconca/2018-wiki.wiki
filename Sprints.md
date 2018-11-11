@@ -66,6 +66,14 @@ Enter your sprint here:
 * Interested in sprinting on This Project? Add your name:
 * Sprint tasks / issues list:  https://github.com/shiroyuki/Imagination/issues
 
+## PyEnvDiff - Feedback & Iterate Sprint
+* <https://github.com/jnmclarty/pyenvdiff-lib>
+* Jeffrey McLarty @ gmail.com
+* See GH issues for the project, but even just 10 mins of feedback would be cool.
+
+
+
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
