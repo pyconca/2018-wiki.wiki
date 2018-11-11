@@ -387,7 +387,7 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 57. Ben Cuthbert
 58. Daniel Gale
 59. Martin Cayouette
-60. .
+60. Francois Robichaud
 
 #### Waitlist
 
