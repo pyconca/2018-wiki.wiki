@@ -72,7 +72,7 @@ Please note that this tutorial is 2 hours long.
 49. Nathalie Connolly 
 50. Ankit Mittal
 51. Amaury Couveignes
-52.
+52. Deepinder Dhaliwal
 53.
 54.
 55.
