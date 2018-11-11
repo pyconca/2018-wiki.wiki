@@ -72,8 +72,10 @@ Enter your sprint here:
 * Jeffrey McLarty @ gmail.com
 * See GH issues for the project, but even just 10 mins of feedback would be cool.
 
-
-
+## Validada - Make 3.x Compat Sprint
+* <https://github.com/jnmclarty/validada>
+* Jeffrey McLarty @ gmail
+* If anybody wants to help me upgrade to python 3, I could guide somebody to learn the moderately advanced python concepts used to make the API.  I'll be straddling this and/or the other project I linked above, depending on interest.  
 
 ### Interested in sprinting on a Project
 
