@@ -6,6 +6,7 @@ Lightning talks are taking place on Sunday November 11th starting at 9am. Anyone
 * Aly Sivji, **Interactive Introspection with `ls`**
 * Juti Noppornpitak, **Systematic Problem Solving Process**
 * Abhin Chhabra, **Combining Lego blocks and Python**
+* Jeffrey McLarty, **What happens if you combine a keylogger with a python interpreter?**
 
 ## Template
 
