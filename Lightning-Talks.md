@@ -5,6 +5,7 @@ Lightning talks are taking place on Sunday November 11th starting at 9am. Anyone
 * Howard Schneider, **Classless but Ebbinghaus-polite Python Coding**
 * Aly Sivji, **Interactive Introspection with `ls`**
 * Juti Noppornpitak, **Systematic Problem Solving Process**
+* Abhin Chhabra, **Combining Lego blocks and Python**
 
 ## Template
 
