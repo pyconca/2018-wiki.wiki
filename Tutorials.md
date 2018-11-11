@@ -71,7 +71,7 @@ Please note that this tutorial is 2 hours long.
 48. Larbi Gharib
 49. Nathalie Connolly 
 50. Ankit Mittal
-51. Daniel Gale
+51. 
 52.
 53.
 54.
@@ -384,7 +384,6 @@ The Azure Machine Learning SDK's PyTorch estimator enables you to easily submit 
 54. Adrian Chong
 55. Cailen McQuattie
 56. David Pothier
-57. Ben Cuthbert
 ---
 
 ## [Zero to API, creating an authenticated api from scratch](https://2018.pycon.ca/talks/talk-PC-55495/)
