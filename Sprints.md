@@ -73,13 +73,15 @@ Enter your sprint here:
 * Sprint tasks / issues list:  https://github.com/shiroyuki/Imagination/issues
 
 ## PyEnvDiff - Feedback & Iterate Sprint
-* <https://github.com/jnmclarty/pyenvdiff-lib>
-* Jeffrey McLarty @ gmail.com
-* See GH issues for the project, but even just 10 mins of feedback would be cool.
+* Home Page: <http://pyenvdiff.com/> Note, free API functionality is no longer configured by default.
+* Repo: <https://github.com/jnmclarty/pyenvdiff-lib>
+* Jeffrey McLarty @ gmail.com (Guy in blue plaid hoodie, @jnmclarty on slack, #pyenvdiff channel)
+* I would love to chat for just 10 mins on feedback on even the README/site.
+* Issues: <https://github.com/jnmclarty/pyenvdiff-lib/issues>
 
 ## Validada - Make 3.x Compat Sprint
 * <https://github.com/jnmclarty/validada>
-* Jeffrey McLarty @ gmail
+* Jeffrey McLarty @ gmail.com (Guy in blue plaid hoodie, @jnmclarty on slack) 
 * If anybody wants to help me upgrade to python 3, I could guide somebody to learn the moderately advanced python concepts used to make the API.  I'll be straddling this and/or the other project I linked above, depending on interest.  
 
 ## Deep Reinforcement Learning/Machine Learning - beginner/ML-curious friendly
