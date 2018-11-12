@@ -77,6 +77,20 @@ Enter your sprint here:
 * Jeffrey McLarty @ gmail
 * If anybody wants to help me upgrade to python 3, I could guide somebody to learn the moderately advanced python concepts used to make the API.  I'll be straddling this and/or the other project I linked above, depending on interest.  
 
+## Deep Reinforcement Learning/Machine Learning - beginner/ML-curious friendly
+
+* Main Contact: [Sprinter Lead](mailto:mcfletch@vrplumber.com)
+* Interested in sprinting on This Project? Add your name:
+* Tasks (edit your goals in below)
+  * Play with various base approaches (DDPG, Deep Q Networks) on Toy AI Gym Tasks
+    * Truly toy environments (e.g. Tic Tac Toe) to see if it improves iteration speed
+  * Help setup developer environments for ML/Deep Reinforcement Learning
+  * Explore tools for (formal or semi-formal) experiment tracking
+  * Maybe do some cloud spin-up (Colaboratory, Azure, etc)
+  * If we get enough time, explore:
+    * Curiosity-Driven Exploration
+    * Dropout as Bayesian Approximation
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
