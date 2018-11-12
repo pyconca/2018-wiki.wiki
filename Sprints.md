@@ -108,3 +108,10 @@ Enter your sprint here:
 * [Doug Latornell](mailto:doug.latornell@43ravens.ca)
 * [Paul Ganssle](https://ganssle.io) (@pganssle)
 * [Benoit Paquet](https://github.com/benoxoft)
+
+### Other projects that can have support from organizers if sprinters are interested:
+* [Ansible](https://github.com/ansible/ansible)
+* [CPython])(https://github.com/python/cpython)
+* [Kivy](https://github.com/kivy)
+* [Invoke](https://github.com/pyinvoke/invoke/)
+* [Fabric](https://github.com/fabric/fabric)
