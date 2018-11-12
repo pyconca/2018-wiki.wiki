@@ -122,3 +122,5 @@ Enter your sprint here:
 * [Kivy](https://github.com/kivy)
 * [Invoke](https://github.com/pyinvoke/invoke/)
 * [Fabric](https://github.com/fabric/fabric)
+* [setuptools](https://github.com/pypa/setuptools)
+* [dateutil](https://github.com/dateutil/dateutil)
