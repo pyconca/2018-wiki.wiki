@@ -46,6 +46,7 @@ Enter your sprint here:
     * [Jarek Piórkowski](https://piorkowski.ca/)
     * [Daniel Mouris](https://github.com/dgmouris)
     * [Jean-Michel "Moo" Moreau](https://github.com/jm-moreau) - Available Tuesday Afternoon.
+    * [Jane Illarionova] (https://github.com/JaneIllario)
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
