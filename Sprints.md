@@ -60,6 +60,7 @@ Enter your sprint here:
     *   [Jack Cooper](https://github.com/johneddcooper)
     *   _Your Name_
 *   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
+*	[Setting up development environment](https://python-sprints.github.io/pandas/guide/)
 
 ## Imagination Brainstorming/Development Sprint
 
