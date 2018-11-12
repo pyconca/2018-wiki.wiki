@@ -68,12 +68,13 @@ Enter your sprint here:
 *   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
 *	[Setting up development environment](https://python-sprints.github.io/pandas/guide/pandas_setup.html)
 
-## Imagination Brainstorming/Development Sprint
+## Imagination Brainstorming Sprint
 
 * <https://github.com/shiroyuki/Imagination>
 * Main Contact: [Juti Noppornpitak](https://github.com/shiroyuki)
 * Interested in sprinting on This Project? Add your name:
 * Sprint tasks / issues list:  https://github.com/shiroyuki/Imagination/issues
+* Basically, it is a discussion on the application, library design faults, improvement etc.
 
 ## PyEnvDiff - Feedback & Iterate Sprint
 * Home Page: <http://pyenvdiff.com/> Note, free API functionality is no longer configured by default.
