@@ -111,6 +111,17 @@ Enter your sprint here:
   * write a pygtk backend
   * clean, diff and view sensehat data.  
 
+## setuptools
+
+* <https://github.com/pypa/setuptools>
+* Main Contact: [Sprinter Lead](mailto:sprinterlead@mailinator.com)
+* Interested in sprinting on This Project? Add your name:
+* [Dorian Pula](https://github.com/dorianpula)
+* Sprint tasks / issues list:
+** Improve [declarative support in setup.cfg](https://github.com/pypa/setuptools/issues/1055)
+** Adding a bot / CLI to convert between setup.py and declarative setup.cfg
+*** [setuptools-py2cfg](https://pypi.org/project/setuptools-py2cfg/)
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
@@ -120,9 +131,8 @@ Enter your sprint here:
 
 ### Other projects that can have support from organizers if sprinters are interested:
 * [Ansible](https://github.com/ansible/ansible)
-* [CPython])(https://github.com/python/cpython)
+* [CPython](https://github.com/python/cpython)
 * [Kivy](https://github.com/kivy)
 * [Invoke](https://github.com/pyinvoke/invoke/)
 * [Fabric](https://github.com/fabric/fabric)
-* [setuptools](https://github.com/pypa/setuptools)
 * [dateutil](https://github.com/dateutil/dateutil)
