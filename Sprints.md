@@ -91,6 +91,17 @@ Enter your sprint here:
     * Curiosity-Driven Exploration
     * Dropout as Bayesian Approximation
 
+## karmapi
+
+* <https://github.com/swfiua/karmapi>
+* Main Contact: [Johnny Gill](mailto:swfiua@gmail.com)
+* Interested in sprinting on This Project? Add your name:
+* [Sprinter One](mailto:sprinterone@mailinator.com)
+* Sprint tasks:
+  * pick a module, make it better.
+  * write a pygtk backend
+  * clean, diff and view sensehat data.  
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
