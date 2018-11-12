@@ -42,6 +42,7 @@ Enter your sprint here:
     * [Chris Dryden](https://gitlab.com/chrisdryden)
     * [Jarek Piórkowski](https://piorkowski.ca/)
     * [Daniel Mouris](https://github.com/dgmouris)
+    * [Jean-Michel "Moo" Moreau](https://github.com/jm-moreau) - Available Tuesday Afternoon.
     * Your name here
 * Sprint tasks / issues list:  
     * https://github.com/pallets/flask/issues
