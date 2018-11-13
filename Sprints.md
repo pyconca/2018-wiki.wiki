@@ -124,6 +124,15 @@ Enter your sprint here:
 ** Adding a bot / CLI to convert between setup.py and declarative setup.cfg
 *** [setuptools-py2cfg](https://pypi.org/project/setuptools-py2cfg/)
 
+## gunicorn
+
+* <https://github.com/benoitc/gunicorn>
+* Main Contact: [Sprinter Lead](mailto:cuongtran92@mailinator.com)
+* Interested in sprinting on This Project? Add your name:
+* [Cuong Tran](https://github.com/cuongtranx)
+* Sprint tasks / issues list:
+** 
+
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
