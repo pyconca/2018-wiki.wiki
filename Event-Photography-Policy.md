@@ -17,5 +17,5 @@ If you have any questions, please contact us via e-mail (organizers at pycon.ca)
 
 ##### Footnotes
 
-1. Excluded videos from keynote or talk sessions.
-2. Until the organizer committee agrees to allow commercial uses of photos, no materials shall be used for commercial purposes. If you need one, please write to **organizers at pycon.ca** for explicit permission for the time being.
+1. Except keynotes or talk sessions.
+2. Until the organizer committee agrees to allow commercial uses of photos, no materials shall be used for commercial purposes. If you need one, please write to **organizers at pycon.ca** to request permission.
