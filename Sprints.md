@@ -65,6 +65,7 @@ Enter your sprint here:
     *   [Ksenia Gueletina](https://github.com/gueletk)
     *   [Sowndarya Krishnamoorthy](https://github.com/sowndkrish)
     *   [Robert Lin](https://github.com/modlin)
+    *   [Doug Latornell](https://github.com/douglatornell)
 *   Sprint tasks / issues list: <https://github.com/pandas-dev/pandas/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3ADocs>
 *	[Setting up development environment](https://python-sprints.github.io/pandas/guide/pandas_setup.html)
 
@@ -136,7 +137,6 @@ Enter your sprint here:
 ### Interested in sprinting on a Project
 
 * [Paul Gamble](https://github.com/paulywill)
-* [Doug Latornell](mailto:doug.latornell@43ravens.ca)
 * [Paul Ganssle](https://ganssle.io) (@pganssle)
 * [Benoit Paquet](https://github.com/benoxoft)
 
